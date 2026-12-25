@@ -1,0 +1,20 @@
+# environments and build output
+.venv/
+build/
+dist/
+Installer/
+Downloads/
+models/
+__pycache__/
+
+# personal data: settings with keys, logs, saved descriptions
+settings.json
+captions_cache.json
+pixa*.log*
+pixa_problems.txt
+*.tmp
+*.zip
+
+# internal notes and drafts of the logo
+docs/Entscheidungen.md
+Bilder Logo/

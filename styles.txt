@@ -1,0 +1,8 @@
+# PIXA styles: one "Name = text" per line. The text is added to the end of every prompt.
+# Add or change lines freely, then restart PIXA to see them in the Style list.
+Korean Manhwa = Korean webtoon manhwa art, crisp thin clean lineart, flat cel shading with soft gradients, bright clean vibrant palette, glossy large detailed eyes, smooth airbrushed skin
+Chinese Manhua = Chinese manhua donghua illustration, painterly digital art with soft blended shading and almost no outlines, rich jewel-tone colors, ethereal glow, ornate xianxia fantasy aesthetic, flowing silk fabric
+Anime Semi-Realistic = semi-realistic anime digital painting, realistic facial proportions with slightly stylized anime eyes, painterly rendered skin and hair, realistic lighting and materials, highly detailed concept art
+Anime Realistic = realistic anime 3D render, lifelike skin with subsurface scattering, realistic hair strands and fabric texture, anime-inspired facial features, cinematic volumetric lighting, high-end game cinematic quality
+Realistic = photorealistic photograph, DSLR, natural daylight, real skin pores and texture, true-to-life colors, sharp focus
+Cinematic = cinematic film still from a historical fantasy movie, anamorphic 35mm lens, dramatic rim lighting, teal and orange color grade, subtle film grain, shallow depth of field
